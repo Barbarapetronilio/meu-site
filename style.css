@@ -58,7 +58,7 @@ body {
   display: block;           /* permite centralizar com margin */
   margin: 0 auto 20px auto; /* centraliza horizontalmente e adiciona espaço abaixo */
   object-fit: cover;        /* mantém proporção da imagem e recorta se necessário */
-  object-position: 50% 40%;  /* centralizar o rosto */
+  object-position: 50% 40%;  /* 50% horizontal e 40% vertical */
 }
 
 .hero h1 {
@@ -110,4 +110,21 @@ footer {
   padding: 20px;
   font-size: 0.9rem;
   color: #666;
+}
+
+/* Ajustes para celular */
+@media (max-width: 600px) {
+  .navbar ul {
+    flex-direction: column; /* menu vertical */
+    padding: 10px;          /* menos espaçamento */
+    gap: 10px;              /* distância menor entre os itens */
+  }
+
+  .navbar li {
+    margin: 10px 0;         /* margem vertical menor */
+  }
+
+  .navbar a {
+    font-size: 16px;        /* fonte menor para caber na tela */
+  }
 }
